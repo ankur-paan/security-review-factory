@@ -1,0 +1,16 @@
+[project]
+name = "security-review-factory"
+version = "0.1.0"
+description = "Evidence-gated, resumable source review with an independently reviewed finding deck"
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["reviewer"]
+
+[tool.setuptools.package-data]
+reviewer = ["html_design_skill.md"]
